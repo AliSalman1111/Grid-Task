@@ -1,0 +1,1081 @@
+html{
+    --color:rgba(0, 0, 0, 0.403);
+    --pading-top:60px;
+}
+
+
+
+.container {  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 2fr 2rf 2fr 1fr;
+  grid-auto-columns: 1fr;
+  gap: 0px 0px;
+  grid-auto-flow: row;
+  grid-template-areas:
+    "IPHONE IPHONE LEARN-MORE LEARN-MORE"
+    /* "IPHONE IPHONE LEARN-MORE LEARN-MORE" */
+    "Brand IMAC-RETINA IMAC-RETINA POPULAR"
+    /* "Brand IMAC-RETINA IMAC-RETINA POPULAR" */
+    "Games MuchBetter MuchBetter POPULAR"
+    /* "Games MuchBetter MuchBetter POPULAR" */
+    "Twitter  Experience vision vision";
+
+    /* padding-top: 60px; */
+}
+
+.IPHONE { 
+    grid-area: IPHONE; 
+display: flex;
+padding-top: var(--pading-top);
+}
+
+.content-sec1{
+    width: 40%;
+   padding-left: 50px;
+   padding-top: 20px;
+ padding-right: 90px;
+}
+
+.content-sec1 h4{
+  font-family: "Montserrat Alternates", sans-serif;
+ 
+  font-style: normal;
+  color: var( --color);
+}
+
+.content-sec1 h2{
+   font-family: "Arvo", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.content-sec1 p{
+    font-family: "Open Sans", sans-serif;
+    font-size: .875rem;
+ color: var( --color);
+line-height: 30px;
+}
+
+.img{
+    width: 50%;
+    margin-left: 60px;
+    padding-right: 50px;
+     position: relative;
+}
+.IPHONE .img img{
+    width: 90%;
+     position: absolute;
+    bottom: 0px;
+}
+
+.LEARN-MORE {
+     grid-area: LEARN-MORE;
+    text-align: center;
+    background-color: #F7F8F9;
+
+    padding-top: var(--pading-top);
+    /* padding-bottom: 50px; */
+    }
+.LEARN-MORE a{
+    color: rgba(0, 128, 45, 0.608);
+}
+.LEARN-MORE  p{
+ font-family: "Open Sans", sans-serif;
+    font-size: .875rem;
+      font-weight:bold;
+ color: var( --color);
+
+
+}
+
+
+.LEARN-MORE  h1{
+
+
+ font-family: "Arvo", serif;
+  font-weight: 400;
+  font-style: normal;
+/* font-size: 3.125rem; */
+color: rgba(0, 0, 0, 0.775);
+/* border: 1px solid black; */
+width: 70%;
+margin: auto;
+margin-bottom: 20px;
+}
+
+.Brand { 
+    
+    
+    grid-area: Brand;
+text-align: center; 
+   padding-top: var(--pading-top);
+background-color: #F05638;
+}
+.Brand img{
+    width: 80%;
+}
+.Brand h2{
+   color: white;
+     font-family: "Arvo", serif;
+  font-weight: 700;
+  font-style: normal;
+
+  /* border: 1px solid black; */
+  width: 60%;
+  margin: auto;
+  /* font-size: 3.125rem; */
+}
+
+.Brand a{
+    text-decoration: none  ;
+    color: yellow;
+     font-family: "Open Sans", sans-serif;
+
+}
+.IMAC-RETINA {
+     grid-area: IMAC-RETINA; 
+    display: flex;
+position: relative;
+padding-top: var(--pading-top);
+    }
+.IMAC-RETINA .div1{
+
+
+    width: 50%;
+    height: 100%;
+}
+ .IMAC-RETINA .div2{
+
+    width: 50%;
+    padding-right: 50px;
+     padding-left: 50px;
+ }
+
+
+.IMAC-RETINA img{
+
+
+    width: 60%;
+    margin-right: 300px;
+    position: absolute;
+
+    bottom: 0px;
+    left: -220px;
+   
+}
+.IMAC-RETINA .div1 h2,.div1 h4{
+    padding-left: 70px;
+}
+.IMAC-RETINA .div1 h2{
+        font-family: "Arvo", serif;
+  font-weight: 400;
+  font-style: normal;
+  width: 60%;
+  /* border: 1px solid black; */
+}
+.IMAC-RETINA .div1 h4{
+     font-family: "Open Sans", sans-serif;
+    font-size: 14px;
+      font-weight:bold;
+      color: var( --color);
+}
+
+.IMAC-RETINA .div2 p{
+
+  
+ font-family: "Open Sans", sans-serif;
+    font-size: 14px;
+     
+line-height: 30px;
+color: rgba(0, 0, 0, 0.397);
+}
+
+.IMAC-RETINA .div2 a{
+    text-decoration: none;
+    color: #27B9C2;
+     font-family: "Open Sans", sans-serif;
+    font-size: 14px;
+      font-weight:bold;
+}
+.POPULAR { 
+    grid-area: POPULAR; 
+background-color: #8F76BC;
+text-align: center;
+padding-top: var(--pading-top);
+padding-bottom: 20px;
+}
+.POPULAR .div1{
+padding: 20px;
+    border-radius: 50%;
+    border: 1px solid #8F76BC;
+    background-color: #8166B0;
+}
+
+.POPULAR .div1 p{
+ font-family: "Open Sans", sans-serif;
+    font-size: 14px;
+    color: white;
+
+}
+.POPULAR h2{
+      font-family: "Arvo", serif;
+  font-weight: 700;
+  font-style: normal;
+  color: white; 
+  font-size: 1.875rem;
+}
+.POPULAR .p{
+
+font-family: "Open Sans", sans-serif;
+    font-size: .9375rem;
+    color: white;
+  
+    width: 75%;
+    margin: auto;
+    line-height: 30px;
+    margin-bottom:30px ;
+}
+.POPULAR a{
+
+    padding: 10px 19px;
+    background-color: #FFC80A;
+    /* margin-top: 30px; */
+    border-radius: 35px;
+    text-decoration: none;
+    color: black;
+    font-family: "Open Sans", sans-serif;
+}
+.POPULAR .div1 img{
+
+width: 80%;
+}
+.Games {
+ 
+    grid-area: Games; 
+
+text-align: center;
+padding-top: var(--pading-top);
+}
+.Games h2 {
+      font-family: "Arvo", serif;
+  font-weight: 400;
+  font-style: normal;
+
+ 
+}
+.Games img{
+    width: 80%;
+    margin: auto;
+    padding-right: 50px;
+}
+.Games a {
+
+   text-decoration: none;
+    color: #27B9C2;
+     font-family: "Open Sans", sans-serif;
+    font-size: 14px;
+      font-weight:bold;
+}
+
+.MuchBetter { 
+    grid-area: MuchBetter; 
+/* text-align: center; */
+background-image: url(./Images/5bc2f42d5a5ed97dab707e7e_UX.png);
+background-position: center center;
+background-size: contain;
+background-repeat: no-repeat;
+position: relative;
+background-color: #93B6B7;
+background-blend-mode: darken; 
+}
+.MuchBetter h2{
+    padding-top: var(--pading-top);
+      color: white;
+     font-family: "Arvo", serif;
+  font-weight: 700;
+  font-style: normal;
+  text-align: center;
+}
+.MuchBetter p{
+    background-color: #F05638;
+    color: white;
+width: 100px;
+margin-left: 40px;
+border-radius: 10px;
+text-align: center;
+}
+.MuchBetter img{
+    width: 80%;
+   padding-right: 100px;
+   position: absolute;
+   bottom: 0px;
+   left: 2%;
+}
+.Twitter { 
+    grid-area: Twitter;
+text-align: center;
+background-color: #38D5F4;
+}
+
+.Twitter .div1{
+    background-color: #35CFED;
+  width: 160px;
+  height: 160px;
+  
+    border-radius: 50%;
+margin: auto;
+ padding: 20px;
+/*padding-top: 40px; */
+}
+.Twitter .div1 h2{
+
+/* border: 1px solid black; */
+width: 80%;
+margin: auto;
+margin-top: 15px;
+color: white;
+   font-family: "Arvo", serif;
+  font-weight: 400;
+
+}
+.Twitter .div1 img{
+
+    width: 70px;
+}
+.Experience {
+    
+    grid-area: Experience;
+text-align: center;
+  padding-top: var(--pading-top);
+}
+.Experience  h2{
+  width: 80%;
+margin: auto;
+margin-top: 30px;
+
+   font-family: "Arvo", serif;
+  font-weight: 400;   
+ 
+}
+
+.Experience  p{
+
+background-color: rgba(0, 128, 0, 0.803);
+color: white;
+width: 100px;
+border-radius: 10px;
+margin: auto;
+font-size: .625rem;
+   font-family: "Open Sans", sans-serif;
+
+}
+.vision { grid-area: vision;
+
+display: flex;
+background-color: #2A2A2A;
+  /* padding-top: var(--pading-top); */
+}
+.vision .img{
+    width: 50%;
+}
+
+.img img{
+   width: 50%;
+   margin-top: 0px;
+}
+.h2{
+    width: 50%;
+}
+.vision .h2 h2{
+    width:70%;
+   
+margin-top: 15px;
+padding-top: 20px;
+   font-family: "Arvo", serif;
+  font-weight: 400;  
+  color: white;
+}
+
+
+
+@media screen and (min-width:1000px) and (max-width:1250px) {
+    
+
+.content-sec1{
+    width: 40%;
+   padding-left: 20px;
+   padding-top: 20px;
+ padding-right: 20px;
+}
+
+.img{
+    width: 50%;
+    margin-left: 60px;
+    padding-right: 50px;
+    position: relative;
+}
+.IPHONE .img img{
+    width: 90%;
+    position: absolute;
+    bottom: 0px;
+    top: 0px;
+    height: 100%;
+}
+    
+
+.LEARN-MORE  h1{
+width: 90%;
+}
+
+.Brand img{
+    width: 80%;
+}
+.Brand h2{
+  
+  width: 90%;
+
+  padding-bottom: 20px;
+}
+
+.IMAC-RETINA .div1{
+
+
+    width: 50%;
+    height: 100%;
+}
+ .IMAC-RETINA .div2{
+
+    width: 50%;
+    padding-right: 50px;
+     padding-left: 50px;
+ }
+
+
+.IMAC-RETINA img{
+
+
+    width: 60%;
+    margin-right: 300px;
+    position: absolute;
+
+    bottom: 0px;
+    left: -160px;
+   
+}
+.IMAC-RETINA .div1 h2,.div1 h4{
+    padding-left: 30px;
+}
+.IMAC-RETINA .div1 h2{
+        font-family: "Arvo", serif;
+  font-weight: 400;
+  font-style: normal;
+  width: 90%;
+  /* border: 1px solid black; */
+}
+.vision .img{
+    width: 50%;
+}
+
+.img img{
+   width:80%;
+   margin-top: 0px;
+}
+.h2{
+    width: 200px;
+}
+.vision .h2 h2{
+    width:90%;
+
+   height: 80%;
+margin-top: 15px;
+padding-top: 40px;
+   font-family: "Arvo", serif;
+  font-weight: 400;  
+  color: white;
+}
+.Experience {
+    
+    grid-area: Experience;
+text-align: center;
+  padding-top: 10px;
+}
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (min-width:600px) and (max-width:1000px) {
+
+
+
+
+
+.container {  display: grid;
+  grid-template-columns: 1fr 1fr ;
+  grid-template-rows: auto 1fr 1fr 1fr auto auto auto 0.5fr;
+  /* grid-auto-columns: 1fr; */
+  gap: 0px 0px;
+  grid-auto-flow: row;
+  grid-template-areas:
+   "LEARN-MORE LEARN-MORE"
+    "IPHONE IPHONE "
+    
+
+  
+    "Brand Games "
+    " IMAC-RETINA IMAC-RETINA "
+"Twitter POPULAR "
+
+    " MuchBetter POPULAR"
+    "Experience Experience"
+  
+    "vision vision";
+
+    /* padding-top: 60px; */
+}
+
+
+
+.IPHONE { 
+    grid-area: IPHONE; 
+display: flex;
+padding-top: var(--pading-top);
+}
+
+.content-sec1{
+    width: 40%;
+   padding-left: 50px;
+   padding-top: 20px;
+ padding-right: 90px;
+}
+
+.content-sec1 h4{
+  font-family: "Montserrat Alternates", sans-serif;
+ 
+  font-style: normal;
+  color: var( --color);
+}
+
+.content-sec1 h2{
+   font-family: "Arvo", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.content-sec1 p{
+    font-family: "Open Sans", sans-serif;
+    font-size: .875rem;
+ color: var( --color);
+line-height: 30px;
+}
+
+.img{
+    width: 50%;
+    margin-left: 60px;
+    padding-right: 50px;
+     position: relative;
+}
+.IPHONE .img img{
+    width: 70%;
+     position: absolute;
+    bottom: 0px;
+    top: 0px;
+    height: 100%;
+}
+
+.LEARN-MORE {
+     grid-area: LEARN-MORE;
+    text-align: center;
+    background-color: #F7F8F9;
+
+    padding-top: var(--pading-top);
+    /* padding-bottom: 50px; */
+    order: -1;
+    padding-bottom: 30px;
+    }
+
+.LEARN-MORE  p{
+ font-family: "Open Sans", sans-serif;
+    font-size: .875rem;
+      font-weight:bold;
+ color: var( --color);
+
+
+}
+
+
+.LEARN-MORE  h1{
+
+
+ font-family: "Arvo", serif;
+  font-weight: 400;
+  font-style: normal;
+/* font-size: 3.125rem; */
+color: rgba(0, 0, 0, 0.775);
+/* border: 1px solid black; */
+width: 70%;
+margin: auto;
+margin-bottom: 20px;
+}
+
+
+
+
+.IMAC-RETINA {
+     grid-area: IMAC-RETINA; 
+    display: flex;
+position: relative;
+padding: 30px;
+    }
+.IMAC-RETINA .div1{
+
+
+    width: 50%;
+    height: 100%;
+}
+ .IMAC-RETINA .div2{
+
+    width: 50%;
+    padding-right: 50px;
+     padding-left: 50px;
+ }
+
+
+.IMAC-RETINA img{
+
+
+    width: 50%;
+    margin-right: 300px;
+    position: absolute;
+
+    /* bottom: -20px; */
+    left: -20%;
+   overflow: hidden;
+}
+.IMAC-RETINA .div1 h2,.div1 h4{
+    padding-left: 70px;
+}
+.IMAC-RETINA .div1 h2{
+        font-family: "Arvo", serif;
+  font-weight: 400;
+  font-style: normal;
+  width: 70%;
+  /* border: 1px solid black; */
+}
+.IMAC-RETINA .div1 h4{
+     font-family: "Open Sans", sans-serif;
+    font-size: 14px;
+      font-weight:bold;
+      color: var( --color);
+}
+.IMAC-RETINA .div2{
+    padding-top: 50px;
+}
+.IMAC-RETINA .div2 p{
+
+  
+ font-family: "Open Sans", sans-serif;
+    font-size: 14px;
+     
+line-height: 30px;
+color: rgba(0, 0, 0, 0.397);
+}
+
+.IMAC-RETINA .div2 a{
+    text-decoration: none;
+    color: #27B9C2;
+     font-family: "Open Sans", sans-serif;
+    font-size: 14px;
+      font-weight:bold;
+}
+
+
+
+.Twitter { 
+    grid-area: Twitter;
+text-align: center;
+background-color: #38D5F4;
+}
+
+.Twitter .div1{
+    background-color: #35CFED;
+  width: 200px;
+  height: 200px;
+  
+    border-radius: 50%;
+margin: auto;
+ padding: 20px;
+/*padding-top: 40px; */
+margin-top: 30%;
+}
+.Twitter .div1 h2{
+
+/* border: 1px solid black; */
+width: 80%;
+margin: auto;
+margin-top: 15px;
+color: white;
+   font-family: "Arvo", serif;
+  font-weight: 400;
+
+}
+.Twitter .div1 img{
+
+    width: 70px;
+}
+
+.Experience {
+    
+    grid-area: Experience;
+text-align: center;
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+
+
+
+.Experience  h2{
+  width: 80%;
+margin: auto;
+margin-top: 10px;
+
+   font-family: "Arvo", serif;
+  font-weight: 400;   
+ 
+}
+
+
+.vision { grid-area: vision;
+
+display: flex;
+background-color: #2A2A2A;
+  /* padding-top: var(--pading-top); */
+}
+.vision .img{
+    width: 50%;
+}
+.img{
+   margin-left: 0px;
+   padding: 0px;
+
+}
+.img img{
+   width: 60%;
+   margin-top: 0px;
+  
+}
+.h2{
+    width: 50%;
+}
+.vision .h2 h2{
+    width:80%;
+   
+margin-top: 20%;
+padding-top: 20px;
+   font-family: "Arvo", serif;
+  font-weight: 400;  
+  color: white;
+}
+
+
+}
+
+
+
+@media screen and (max-width:600px) {
+
+      html, body {
+  
+    overflow-x: hidden;
+  }
+
+.container {  display: grid;
+  grid-template-columns: 1fr ;
+   grid-template-rows: auto auto auto auto auto auto auto auto auto auto;
+  /* grid-auto-columns: 1fr; */
+  gap: 0px 0px;
+  /* grid-auto-flow: row; */
+  grid-template-areas:
+   "LEARN-MORE "
+    "IPHONE "
+    "Brand "
+    "Games "
+    " IMAC-RETINA "
+"Twitter "
+" MuchBetter "
+    " POPULAR "
+    "Experience "
+    "vision ";
+
+    /* padding-top: 60px; */
+
+
+
+width: 100%;
+
+}
+
+  .container > * {
+    width: 100% !important;   /* 👈 أي عنصر جوة ياخد العرض كله */
+    grid-column: 1 / -1;       /* 👈 يمتد على العمود */
+  }
+
+
+.LEARN-MORE {
+     grid-area: LEARN-MORE;
+    text-align: center;
+    background-color: #F7F8F9;
+
+    padding-top: var(--pading-top);
+    width: 500px;
+    padding-bottom: 50px;
+    }
+
+.LEARN-MORE  p{
+ font-family: "Open Sans", sans-serif;
+    font-size: .875rem;
+      font-weight:bold;
+ color: var( --color);
+
+
+}
+
+
+.LEARN-MORE  h1{
+
+
+ font-family: "Arvo", serif;
+  font-weight: 400;
+  font-style: normal;
+/* font-size: 3.125rem; */
+color: rgba(0, 0, 0, 0.775);
+/* border: 1px solid black; */
+width: 100%;
+margin: auto;
+margin-bottom: 20px;
+}
+.IPHONE { 
+    grid-area: IPHONE; 
+display: flex;
+flex-wrap: wrap;
+padding-top: var(--pading-top);
+}
+
+.content-sec1{
+    width: 120%;
+   padding-left: 10px;
+   padding-top: 20px;
+ padding-right: 10px;
+
+}
+.img{
+    width: 60%;
+    margin-left: 0px;
+    padding-right: 0px;
+     position: relative;
+     margin: auto;
+}
+.IPHONE .img img{
+    width: 90%;
+     position:static;
+    bottom: 0px;
+}
+
+.Brand { 
+    
+    
+    grid-area: Brand;
+text-align: center; 
+   padding-top: var(--pading-top);
+background-color: #F05638;
+padding-bottom: 20px;
+}
+.Brand h2{
+   color: white;
+     font-family: "Arvo", serif;
+  font-weight: 700;
+  font-style: normal;
+
+  /* border: 1px solid black; */
+  width: 60%;
+  margin: auto;
+  /* font-size: 3.125rem; */
+  margin-bottom: 20px;
+}
+.IMAC-RETINA {
+     grid-area: IMAC-RETINA; 
+    display:block;
+    
+
+padding-top: var(--pading-top);
+    }
+
+
+.IMAC-RETINA .div1{
+
+
+    width: 100%;
+  height: 250px;
+}
+ .IMAC-RETINA .div2{
+
+    width: 100%;
+    padding-right: 0px;
+     padding-left: 0px;
+ }
+
+
+.IMAC-RETINA img{
+
+
+    width: 60%;
+    margin-right: 300px;
+    position:static;
+
+    bottom: 0px;
+    
+   
+}
+.IMAC-RETINA .div1 h2,.div1 h4{
+    padding-left: 70px;
+}
+.IMAC-RETINA .div1 h2{
+        font-family: "Arvo", serif;
+  font-weight: 400;
+  font-style: normal;
+  width: 90%;
+  /* border: 1px solid black; */
+  /* margin-bottom: 10px; */
+}
+.IMAC-RETINA .div1 h4{
+     font-family: "Open Sans", sans-serif;
+    font-size: 14px;
+      font-weight:bold;
+      color: var( --color);
+}
+
+.IMAC-RETINA .div2 p{
+
+  
+ font-family: "Open Sans", sans-serif;
+    font-size: 14px;
+     
+line-height: 30px;
+color: rgba(0, 0, 0, 0.397);
+
+}
+
+.IMAC-RETINA .div2 a{
+    text-decoration: none;
+    color: #27B9C2;
+     font-family: "Open Sans", sans-serif;
+    font-size: 14px;
+      font-weight:bold;
+}
+
+.Twitter { 
+    grid-area: Twitter;
+text-align: center;
+background-color: #38D5F4;
+margin-top: 20px;
+}
+.MuchBetter { 
+    grid-area: MuchBetter; 
+/* text-align: center; */
+background-image: url(./Images/5bc2f42d5a5ed97dab707e7e_UX.png);
+background-position: center center;
+background-size: contain;
+background-repeat: no-repeat;
+position: relative;
+background-color: #93B6B7;
+background-blend-mode: darken; 
+}
+.MuchBetter p{
+    background-color: #F05638;
+    color: white;
+width: 100px;
+margin-left: 40px;
+border-radius: 10px;
+text-align: center;
+}
+
+.MuchBetter img{
+    width: 90%;
+   
+   position: static;
+   bottom: 0px;
+   left: 2%;
+   margin: auto;
+}
+.Experience {
+    
+    grid-area: Experience;
+text-align: center;
+  padding-top: var(--pading-top);
+  padding-bottom: 30px;
+}
+.Experience  h2{
+  width: 80%;
+margin: auto;
+margin-top: 30px;
+
+   font-family: "Arvo", serif;
+  font-weight: 400;   
+ 
+}
+
+.Experience  p{
+
+background-color: rgba(0, 128, 0, 0.803);
+color: white;
+width: 100px;
+border-radius: 10px;
+margin: auto;
+font-size: .625rem;
+   font-family: "Open Sans", sans-serif;
+padding: 10px;
+}
+
+
+.vision { grid-area: vision;
+
+display: flex;
+flex-wrap: wrap;
+background-color: #2A2A2A;
+  /* padding-top: var(--pading-top); */
+}
+.vision .img{
+    width: 100%;
+}
+
+.img img{
+   width: 70%;
+   margin-top: 0px;
+   margin: auto;
+}
+div .h2{
+    width: 100%;
+    text-align: center;
+}
+.vision .h2 h2{
+    width:70%;
+   margin: auto;
+margin-top: 15px;
+padding-top: 20px;
+margin-bottom: 30px;
+   font-family: "Arvo", serif;
+  font-weight: 400;  
+  color: white;
+}
+
+
+}
+
